@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WorkPulse</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="app-body">
+
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <span class="logo-icon">⚡</span>
+      <span class="logo-text">WorkPulse</span>
+    </div>
+    <nav class="sidebar-nav" id="sidebarNav"></nav>
+    <div class="sidebar-user" id="sidebarUser"></div>
+  </aside>
+
+  
+  <div class="main-wrap">
+    <header class="topbar">
+      <button class="menu-toggle" onclick="toggleSidebar()">☰</button>
+      <div class="topbar-title" id="pageTitle">Dashboard</div>
+      <div class="topbar-right">
+        <span id="currentDateTime" class="datetime-display"></span>
+        <button class="btn btn-sm btn-outline" onclick="logout()">Logout</button>
+      </div>
+    </header>
+
+    <main class="content" id="mainContent">
+      <div class="loading-state">Loading...</div>
+    </main>
+  </div>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/attendance.js"></script>
+  <script src="/js/worklog.js"></script>
+  <script src="/js/leave.js"></script>
+  <script src="/js/manager.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
