@@ -14,7 +14,7 @@ Accessing all attendance records, work logs, and leave requests
 
 Manager
 The Manager oversees a specific group of employees and ensures effective team performance. Key capabilities include:
-Viewing only assigned team members
+Viewing only assigned team members.
 Monitoring employee attendance (present, late, half-day)
 Reviewing work logs submitted by employees
 Approving or rejecting leave requests submitted by team members
